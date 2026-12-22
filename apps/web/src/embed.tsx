@@ -68,7 +68,7 @@ function Embed() {
       )}
       <a
         className="rt-glass rt-embed-chip"
-        href="/"
+        href="/peta"
         target="_blank"
         rel="noopener"
       >

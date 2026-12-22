@@ -1,15 +1,86 @@
 <!doctype html>
-<html lang="id" class="dark">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0b0d10" />
-    <meta name="description" content="Rute cabai dari sentra Garut dan Cianjur ke pasar induk, diperingkat dari harga publik harian." />
-    <title>Rantara · Peta rute cabai</title>
+    <meta name="description" content="Rantara memperingkat rute komoditas pertanian dari sentra produksi ke pasar induk di Pulau Jawa, berdasarkan harga publik harian, biaya angkut, dan susut." />
+    <meta property="og:title" content="Rantara · Know Where Commodities Move. Know Where Value Goes." />
+    <meta property="og:description" content="Peta rute cabai dari sentra produksi ke pasar induk di Pulau Jawa." />
+    <meta property="og:image" content="https://rantara.rmaul.xyz/og.png" />
+    <title>Rantara · Know Where Commodities Move.</title>
+    <link rel="stylesheet" href="/src/landing.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <header class="bar">
+      <a class="brand" href="/" aria-label="Rantara">
+        <svg viewBox="96 100 290 310" aria-hidden="true">
+          <path d="M171 382V144q0-26 26-26h100a64 64 0 0 1 0 128h-68l112 128" fill="none" stroke="#1f8dff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="171" cy="382" r="32" fill="#0b0d10" stroke="#f5f5f7" stroke-width="14" />
+          <circle cx="341" cy="374" r="32" fill="#f5f5f7" />
+          <circle cx="341" cy="374" r="14" fill="#0b0d10" />
+        </svg>
+        <span>Rantara</span>
+      </a>
+      <a class="button small" href="/peta">Buka peta</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Rute komoditas pertanian · Pulau Jawa</p>
+        <h1>Know Where Commodities Move.<br />Know Where Value Goes.</h1>
+        <p class="lede">
+          Rantara memperingkat rute cabai dari sentra produksi ke pasar induk berdasarkan harga
+          publik harian, waktu tempuh, biaya angkut, dan susut selama perjalanan.
+        </p>
+        <div class="actions">
+          <a class="button" href="/peta">Buka peta</a>
+          <a class="button ghost" href="#mitra">Untuk mitra</a>
+        </div>
+      </section>
+
+      <figure class="shot">
+        <img
+          src="/landing/peta.webp"
+          width="1600"
+          height="1000"
+          alt="Peta Rantara: peringkat rute cabai dengan rute terbaik dari Cirebon ke Pasar Jagasatru."
+        />
+      </figure>
+
+      <section class="features" aria-label="Fitur">
+        <article>
+          <h2>Peringkat rute</h2>
+          <p>Harga bersih per kg setelah ongkos angkut, tol, dan susut, untuk setiap pasangan sentra dan pasar.</p>
+        </article>
+        <article>
+          <h2>Pasok dan jual</h2>
+          <p>Ketuk lokasi pabrik atau kebun di peta untuk melihat sumber pasokan dan tempat menjual terbaik.</p>
+        </article>
+        <article>
+          <h2>Waktu berangkat</h2>
+          <p>Perkiraan suhu sepanjang rute dan jam bongkar muat pasar membantu memilih jam keberangkatan.</p>
+        </article>
+      </section>
+
+      <section class="partner" id="mitra">
+        <p class="eyebrow">Untuk mitra</p>
+        <h2>Data rute dan harga melalui API.</h2>
+        <p>
+          Rantara masih versi awal. Kami mencari mitra uji coba: pedagang, agregator, dan platform
+          pertanian yang membutuhkan peringkat rute dan harga bersih di sistem mereka sendiri.
+        </p>
+        <a class="button" href="mailto:rifki.coding@gmail.com?subject=Uji%20coba%20Rantara">Ajukan uji coba</a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        Sumber data: harga publik harian Bapanas dan PIHPS, jaringan jalan © kontributor
+        OpenStreetMap, prakiraan cuaca Open-Meteo. Semua angka adalah perkiraan.
+      </p>
+      <p>© 2026 Rantara</p>
+    </footer>
   </body>
 </html>

@@ -1,7 +1,21 @@
 import { resolve } from "node:path"
 import tailwindcss from "@tailwindcss/vite"
 import react from "@vitejs/plugin-react"
-import { defineConfig, loadEnv } from "vite"
+import { defineConfig, loadEnv, type Plugin } from "vite"
+
+// The map lives at /peta: nginx serves peta.html for it (try_files $uri.html), and in
+// development this does the same.
+function cleanUrls(): Plugin {
+  return {
+    name: "rantara-clean-urls",
+    configureServer(server) {
+      server.middlewares.use((req, _res, next) => {
+        if (req.url === "/peta" || req.url?.startsWith("/peta?")) req.url = req.url.replace("/peta", "/peta.html")
+        next()
+      })
+    },
+  }
+}
 
 // The API key never reaches the browser bundle: in development this proxy adds it, in
 // production nginx does (deploy/nginx). Variables without the VITE_ prefix stay server-side.
@@ -10,7 +24,7 @@ export default defineConfig(({ mode }) => {
   const target = env.RANTARA_API_URL ?? "http://127.0.0.1:3000"
 
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [react(), tailwindcss(), cleanUrls()],
     resolve: {
       alias: {
         "@": resolve(import.meta.dirname, "./src"),
@@ -22,6 +36,7 @@ export default defineConfig(({ mode }) => {
       rollupOptions: {
         input: {
           main: resolve(import.meta.dirname, "index.html"),
+          peta: resolve(import.meta.dirname, "peta.html"),
           embed: resolve(import.meta.dirname, "embed.html"),
         },
         output: {

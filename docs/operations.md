@@ -133,7 +133,12 @@ Monitors run outside the server, so an outage of the whole machine is noticed to
 
 ## Web app (`apps/web`)
 
-Vite + React + shadcn/ui + MapLibre (OpenFreeMap dark style, no key). It ranks corridors by net
+Three entry points: the landing page at `/` (`index.html`, static HTML and `src/landing.css`, no
+JavaScript), the map at `/peta` (`peta.html`; nginx resolves it with `try_files $uri.html`, the
+dev server with a small rewrite in `vite.config.ts`) and the embed at `/embed.html`. Brand assets
+and rules live in `brand/` (see `brand/README.md`).
+
+The map is Vite + React + shadcn/ui + MapLibre (OpenFreeMap dark style, no key). It ranks corridors by net
 value per kg (simulation spoilage and costs, newest published wholesale price at the
 destination), shows the change feed (`GET /api/v1/feed`), and has an embeddable map at
 `/embed.html` (best departure of the next 24 hours) or `/embed.html?depart=<hour 0-23>` (the
@@ -146,8 +151,8 @@ point and costs one request per mode and filter change (supply or sell).
 cd apps/web
 cp .env.example .env.local      # RANTARA_API_URL and a local API key (dev proxy only)
 pnpm install
-pnpm dev                        # http://localhost:5173, /api proxied with the key added
-pnpm build                      # dist/ (index.html, embed.html, assets/)
+pnpm dev                        # http://localhost:5173 (landing), /peta (map); /api proxied
+pnpm build                      # dist/ (index.html, peta.html, embed.html, assets/)
 ```
 
 The browser never holds an API key. In development the Vite proxy adds it; in production nginx

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>app-icon</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path id="tile" d="M112 0 L400 0 C461.856 0 512 50.144 512 112 L512 400 C512 461.856 461.856 512 400 512 L112 512 C50.144 512 0 461.856 0 400 L0 112 C0 50.144 50.144 0 112 0 Z" fill="#0b0d10"/>
+    <path id="route" d="M171 382 L171 144 C171 126.667 179.667 118 197 118 L297 118 C332.346 118 361 146.654 361 182 C361 217.346 332.346 246 297 246 L229 246 L341 374" fill="none" stroke="#1f8dff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="origin" cx="171" cy="382" r="32" fill="#0b0d10" stroke="#f5f5f7" stroke-width="14" stroke-miterlimit="10"/>
+    <circle id="market" cx="341" cy="374" r="32" fill="#f5f5f7"/>
+    <circle id="market-core" cx="341" cy="374" r="14" fill="#0b0d10"/>
+  </g>
+</svg>
