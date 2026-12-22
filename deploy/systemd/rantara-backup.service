@@ -1,0 +1,12 @@
+[Unit]
+Description=Rantara database backup
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/rantara
+ExecStart=/home/ubuntu/rantara/deploy/backup.sh 14
+Nice=10
+ExecStopPost=-/home/ubuntu/rantara/deploy/heartbeat.sh backup

@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS segment_weather;
+DROP TABLE IF EXISTS market_hours;
+ALTER TABLE segments DROP COLUMN IF EXISTS ascent_m, DROP COLUMN IF EXISTS toll_cost;

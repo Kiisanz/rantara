@@ -1,0 +1,604 @@
+{
+ "data": [
+  {
+   "id": 17651811,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3204",
+   "nama_kab_kota": "Kab. Bandung",
+   "pasar_id": 166,
+   "level": 3,
+   "harga": 80000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 166,
+    "kode": 3204001,
+    "nama": "Pasar Sehat Soreang",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3204",
+    "lat": -3.9845216,
+    "lon": 119.6378261
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17651860,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3210",
+   "nama_kab_kota": "Kab. Majalengka",
+   "pasar_id": 172,
+   "level": 3,
+   "harga": 85000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 172,
+    "kode": 3210001,
+    "nama": "Pasar Kadipaten",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3210",
+    "lat": -6.766123799336823,
+    "lon": 108.16892058299466
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17651909,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3213",
+   "nama_kab_kota": "Kab. Subang",
+   "pasar_id": 715,
+   "level": 3,
+   "harga": 90000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 715,
+    "kode": 3213001,
+    "nama": "Pasar Baru Terminal Subang",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3213",
+    "lat": -6.549052903695574,
+    "lon": 107.76982897308285
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17651952,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3271",
+   "nama_kab_kota": "Kota Bogor",
+   "pasar_id": 224,
+   "level": 3,
+   "harga": 100000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 224,
+    "kode": 3271001,
+    "nama": "Pasar Kebon Kembang (Pasar Anyar)",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3271",
+    "lat": -6.590849782395926,
+    "lon": 106.79316606751081
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17651994,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3272",
+   "nama_kab_kota": "Kota Sukabumi",
+   "pasar_id": 202,
+   "level": 3,
+   "harga": 80000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 202,
+    "kode": 3272001,
+    "nama": "Pasar Pelita Sukabumi",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3272",
+    "lat": -6.923047233918107,
+    "lon": 106.93071702801839
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17652036,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3273",
+   "nama_kab_kota": "Kota Bandung",
+   "pasar_id": 204,
+   "level": 3,
+   "harga": 100000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 204,
+    "kode": 3273001,
+    "nama": "Pasar Astana Anyar",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3273",
+    "lat": -6.930540936111323,
+    "lon": 107.60086472463638
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17652084,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3273",
+   "nama_kab_kota": "Kota Bandung",
+   "pasar_id": 207,
+   "level": 3,
+   "harga": 90000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 207,
+    "kode": 3273005,
+    "nama": "Pasar Sederhana",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3273",
+    "lat": 0,
+    "lon": 0
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17652132,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3274",
+   "nama_kab_kota": "Kota Cirebon",
+   "pasar_id": 210,
+   "level": 3,
+   "harga": 65000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 210,
+    "kode": 3274001,
+    "nama": "Pasar Jagasatru",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3274",
+    "lat": 0,
+    "lon": 0
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17652181,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3275",
+   "nama_kab_kota": "Kota Bekasi",
+   "pasar_id": 185,
+   "level": 3,
+   "harga": 84000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 185,
+    "kode": 3275001,
+    "nama": "Pasar Baru Bekasi",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3275",
+    "lat": -6.247120140222582,
+    "lon": 107.01428373191325
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17652228,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3276",
+   "nama_kab_kota": "Kota Depok",
+   "pasar_id": 212,
+   "level": 3,
+   "harga": 95000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 212,
+    "kode": 3276001,
+    "nama": "Pasar Cisalak",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3276",
+    "lat": -6.377561132150097,
+    "lon": 106.86787173867329
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17652277,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3278",
+   "nama_kab_kota": "Kota Tasikmalaya",
+   "pasar_id": 217,
+   "level": 3,
+   "harga": 92333.33,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": {
+    "id": 217,
+    "kode": 3278001,
+    "nama": "Pasar Cikurubuk",
+    "tipe_pasar_id": 8,
+    "kode_kab_kota": "3278",
+    "lat": -7.337677535811929,
+    "lon": 108.20482228913896
+   },
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659163,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3204",
+   "nama_kab_kota": "Kab. Bandung",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 80000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659212,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3210",
+   "nama_kab_kota": "Kab. Majalengka",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 85000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659261,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3213",
+   "nama_kab_kota": "Kab. Subang",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 90000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659304,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3271",
+   "nama_kab_kota": "Kota Bogor",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 100000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659346,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3272",
+   "nama_kab_kota": "Kota Sukabumi",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 80000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659390,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3273",
+   "nama_kab_kota": "Kota Bandung",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 95000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659438,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3274",
+   "nama_kab_kota": "Kota Cirebon",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 65000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659487,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3275",
+   "nama_kab_kota": "Kota Bekasi",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 84000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659534,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3276",
+   "nama_kab_kota": "Kota Depok",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 95000,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17659583,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": "3278",
+   "nama_kab_kota": "Kota Tasikmalaya",
+   "pasar_id": null,
+   "level": 2,
+   "harga": 92333.33,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  },
+  {
+   "id": 17664436,
+   "tanggal": "2026-12-22",
+   "kode_provinsi": "32",
+   "nama_provinsi": "Jawa Barat",
+   "kode_kab_kota": null,
+   "nama_kab_kota": "",
+   "pasar_id": null,
+   "level": 1,
+   "harga": 86633.333,
+   "komoditas_id": 11,
+   "variant_id": 2,
+   "pasar": null,
+   "variant": {
+    "id": 2,
+    "kode": "121002",
+    "nama": "Cabai Merah Keriting"
+   },
+   "komoditas": {
+    "id": 11,
+    "nama": "Cabai"
+   }
+  }
+ ],
+ "totalCount": 22,
+ "meta": {
+  "last_page": 1,
+  "page": 1,
+  "total": 22
+ }
+}

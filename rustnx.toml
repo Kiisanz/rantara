@@ -1,0 +1,16 @@
+# RustNX workspace layout and boundary rules.
+# Boundary enforcement is planned; this file records the intended layout.
+
+[workspace]
+name = "rantara"
+apps = "apps"
+crates = "crates"
+
+[boundaries]
+# Allowed crate-to-crate dependencies (open core). Open crates never depend on `ee/`.
+"crates/domain" = []
+"crates/engine" = ["crates/domain"]
+"crates/ingest" = ["crates/domain"]
+"crates/store" = ["crates/domain"]
+"apps/api" = ["crates/domain", "crates/engine", "crates/store"]
+"apps/ingestor" = ["crates/domain", "crates/ingest", "crates/store"]

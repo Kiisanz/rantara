@@ -1,0 +1,99 @@
+{
+  "description": "Maps raw labels published by Indonesian price sources to canonical ids. Keywords are matched case-insensitively as substrings, first entry wins, so put specific keywords before generic ones. Node keywords name the wholesale market explicitly so retail markets with similar names (e.g. the retail Pasar Kramat Jati) do not map to it. Variant keywords split a commodity into the variants sources price separately; unmatched labels get the variant 'standard'.",
+  "commodities": [
+    {
+      "code": "birds_eye_chili",
+      "keywords": [
+        "rawit"
+      ]
+    },
+    {
+      "code": "red_chili",
+      "keywords": [
+        "cabai merah",
+        "cabe merah",
+        "cabai",
+        "cabe"
+      ]
+    },
+    {
+      "code": "shallot",
+      "keywords": [
+        "bawang merah"
+      ]
+    },
+    {
+      "code": "leafy_greens",
+      "keywords": [
+        "sawi",
+        "bayam",
+        "brokoli",
+        "daun"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "garut",
+      "keywords": [
+        "garut"
+      ]
+    },
+    {
+      "id": "cianjur",
+      "keywords": [
+        "cianjur"
+      ]
+    },
+    {
+      "id": "kramat_jati",
+      "keywords": [
+        "induk kramat jati"
+      ]
+    },
+    {
+      "id": "caringin",
+      "keywords": [
+        "induk caringin"
+      ]
+    },
+    {
+      "id": "gedebage",
+      "keywords": [
+        "induk gedebage"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "curly",
+      "keywords": [
+        "keriting"
+      ]
+    },
+    {
+      "id": "large",
+      "keywords": [
+        "merah besar"
+      ]
+    },
+    {
+      "id": "red",
+      "keywords": [
+        "rawit merah"
+      ]
+    },
+    {
+      "id": "green",
+      "keywords": [
+        "rawit hijau"
+      ]
+    },
+    {
+      "id": "medium",
+      "keywords": [
+        "ukuran sedang"
+      ]
+    }
+  ]
+}

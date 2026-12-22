@@ -1,0 +1,14 @@
+[Unit]
+Description=Rantara temperature forecast along the corridors
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/rantara
+ExecStart=/usr/bin/docker compose -p rantara -f deploy/compose.yaml run --rm ingestor weather
+TimeoutStartSec=10min
+Nice=10
+ExecStopPost=-/home/ubuntu/rantara/deploy/heartbeat.sh weather

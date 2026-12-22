@@ -1,0 +1,20 @@
+Rantara
+Copyright 2026 the Rantara authors
+
+The source code in this repository is licensed under the Apache License, Version 2.0 (LICENSE).
+
+Data in this repository is not covered by the Apache License and keeps its own terms:
+
+- Road geometry in migrations/ (corridors and segments, including
+  1797929764_java_network) is derived from OpenStreetMap data, (c) OpenStreetMap contributors,
+  available under the Open Database License (ODbL) 1.0:
+  https://www.openstreetmap.org/copyright
+  The derived road network is likewise made available under the ODbL 1.0.
+- Climb (ascent) values are computed from the Copernicus GLO-90 Digital Elevation Model,
+  (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under
+  COPERNICUS by the European Union and ESA; all rights reserved.
+- Price samples in crates/ingest/fixtures/ come from PIHPS (Bank Indonesia), SP2KP
+  (Ministry of Trade) and Bapanas, and are included only as small test fixtures. They remain
+  subject to their publishers' terms.
+- Place names for waypoints come from Nominatim reverse geocoding over OpenStreetMap data (ODbL).
+- Weather forecasts are fetched at run time from Open-Meteo (CC BY 4.0) and are not stored here.

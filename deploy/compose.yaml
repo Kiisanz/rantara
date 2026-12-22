@@ -1,0 +1,71 @@
+# Production stack for one server. Project name `rantara`; nothing is exposed publicly.
+#
+#   docker compose -p rantara -f deploy/compose.yaml up -d postgis
+#   docker compose -p rantara -f deploy/compose.yaml run --rm ingestor migrate
+#   docker compose -p rantara -f deploy/compose.yaml run --rm ingestor snapshot
+#   docker compose -p rantara -f deploy/compose.yaml up -d api
+#
+# Secrets come from deploy/.env (POSTGRES_PASSWORD), created on the server, never committed.
+name: rantara
+
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: rantara
+      POSTGRES_DB: rantara
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in deploy/.env}
+    # Loopback only, for SSH tunnels (ssh -L 55432:127.0.0.1:55432 ...).
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-55432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rantara -d rantara"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  ingestor:
+    image: rantara:latest
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    profiles: ["jobs"]
+    depends_on:
+      postgis:
+        condition: service_healthy
+    environment:
+      Database__ConnectionString: postgres://rantara:${POSTGRES_PASSWORD}@postgis:5432/rantara
+      Database__MaxConnections: "4"
+
+  api:
+    image: rantara:latest
+    restart: unless-stopped
+    depends_on:
+      postgis:
+        condition: service_healthy
+    working_dir: /app/api
+    entrypoint: ["api"]
+    command: []
+    environment:
+      RANTARA_CONTENT_ROOT: /app/api
+      Server__Host: 0.0.0.0
+      Server__Port: "3000"
+      # The host's nginx reaches the container through this network's gateway.
+      Server__KnownNetworks__0: 172.26.0.0/16
+      Database__ConnectionString: postgres://rantara:${POSTGRES_PASSWORD}@postgis:5432/rantara
+      Telemetry__ServiceName: rantara-api
+    # Loopback only; nginx terminates TLS and proxies here.
+    ports:
+      - "127.0.0.1:${API_PORT:-18300}:3000"
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.26.0.0/16
+
+volumes:
+  pgdata:

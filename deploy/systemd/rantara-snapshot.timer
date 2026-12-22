@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Rantara price snapshot twice a day (WIB)
+
+[Timer]
+OnCalendar=*-*-* 14:30:00 Asia/Jakarta
+OnCalendar=*-*-* 20:30:00 Asia/Jakarta
+Persistent=true
+RandomizedDelaySec=10min
+
+[Install]
+WantedBy=timers.target

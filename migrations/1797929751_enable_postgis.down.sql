@@ -1,0 +1,1 @@
+-- The PostGIS extension is intentionally left installed; dropping it could break dependent objects.

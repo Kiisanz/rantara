@@ -1,0 +1,620 @@
+{
+ "description": "Nodes of the Java network: wholesale markets in the cities PIHPS publishes wholesale chili prices for, and producing areas with a PIHPS farmgate series (or the province average, marked). Coordinates are approximate (OpenStreetMap Nominatim, 2026-12-23; producing areas at the regency's centre). Existing nodes are kept as they are.",
+ "markets": [
+  {
+   "id": "bekasi_baru",
+   "name": "Pasar Baru Bekasi",
+   "lon": 107.01326,
+   "lat": -6.24884,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "30",
+    "name": "Kota Bekasi"
+   },
+   "note": null
+  },
+  {
+   "id": "bogor_kemang",
+   "name": "Kemang Wholesale Market (Bogor)",
+   "lon": 106.76948,
+   "lat": -6.53986,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "31",
+    "name": "Kota Bogor"
+   },
+   "note": null
+  },
+  {
+   "id": "depok_kemiri_muka",
+   "name": "Kemiri Muka Market (Depok)",
+   "lon": 106.82428,
+   "lat": -6.38592,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "32",
+    "name": "Kota Depok"
+   },
+   "note": "Location from the market's street (Jalan Pasar Kemiri)."
+  },
+  {
+   "id": "sukabumi_pelita",
+   "name": "Pelita Wholesale Market (Sukabumi)",
+   "lon": 106.92879,
+   "lat": -6.92416,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "33",
+    "name": "Kota Sukabumi"
+   },
+   "note": null
+  },
+  {
+   "id": "tasikmalaya_cikurubuk",
+   "name": "Cikurubuk Wholesale Market (Tasikmalaya)",
+   "lon": 108.20333,
+   "lat": -7.33895,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "29",
+    "name": "Kota Tasikmalaya"
+   },
+   "note": null
+  },
+  {
+   "id": "cirebon_jagasatru",
+   "name": "Jagasatru Market (Cirebon)",
+   "lon": 108.56498,
+   "lat": -6.72657,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "28",
+    "name": "Kota Cirebon"
+   },
+   "note": null
+  },
+  {
+   "id": "tangerang_tanah_tinggi",
+   "name": "Tanah Tinggi Wholesale Market (Tangerang)",
+   "lon": 106.6456,
+   "lat": -6.17419,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "26",
+    "name": "Kota Tangerang"
+   },
+   "note": null
+  },
+  {
+   "id": "yogyakarta_giwangan",
+   "name": "Giwangan Market (Yogyakarta)",
+   "lon": 110.38907,
+   "lat": -7.83173,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "41",
+    "name": "Kota Yogyakarta"
+   },
+   "note": null
+  },
+  {
+   "id": "purwokerto_wage",
+   "name": "Wage Market (Purwokerto)",
+   "lon": 109.24921,
+   "lat": -7.42664,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "38",
+    "name": "Kab. Banyumas"
+   },
+   "note": null
+  },
+  {
+   "id": "cilacap_sidodadi",
+   "name": "Sidodadi Market (Cilacap)",
+   "lon": 109.01175,
+   "lat": -7.72036,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "39",
+    "name": "Kab. Cilacap"
+   },
+   "note": null
+  },
+  {
+   "id": "semarang_johar",
+   "name": "Johar Market (Semarang)",
+   "lon": 110.42476,
+   "lat": -6.97211,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "35",
+    "name": "Kota Semarang"
+   },
+   "note": null
+  },
+  {
+   "id": "surakarta_legi",
+   "name": "Legi Market (Surakarta)",
+   "lon": 110.82514,
+   "lat": -7.56266,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "36",
+    "name": "Kota Surakarta (Solo)"
+   },
+   "note": null
+  },
+  {
+   "id": "tegal_kejambon",
+   "name": "Kejambon Market (Tegal)",
+   "lon": 109.13619,
+   "lat": -6.88528,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "37",
+    "name": "Kota Tegal"
+   },
+   "note": null
+  },
+  {
+   "id": "blitar_legi",
+   "name": "Legi Market (Blitar)",
+   "lon": 112.15753,
+   "lat": -8.09896,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "135",
+    "name": "Kota Blitar"
+   },
+   "note": null
+  },
+  {
+   "id": "kediri_setonobetek",
+   "name": "Setono Betek Market (Kediri)",
+   "lon": 112.0162,
+   "lat": -7.82354,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "44",
+    "name": "Kota Kediri"
+   },
+   "note": null
+  },
+  {
+   "id": "madiun_besar",
+   "name": "Besar Market (Madiun)",
+   "lon": 111.52128,
+   "lat": -7.63145,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "47",
+    "name": "Kota Madiun"
+   },
+   "note": null
+  },
+  {
+   "id": "malang_gadang",
+   "name": "Gadang Wholesale Market (Malang)",
+   "lon": 112.63103,
+   "lat": -8.02328,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "43",
+    "name": "Kota Malang"
+   },
+   "note": null
+  },
+  {
+   "id": "probolinggo_baru",
+   "name": "Baru Market (Probolinggo)",
+   "lon": 113.21859,
+   "lat": -7.75474,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "48",
+    "name": "Kota Probolinggo"
+   },
+   "note": null
+  },
+  {
+   "id": "surabaya_osowilangun",
+   "name": "Osowilangun Wholesale Market (Surabaya)",
+   "lon": 112.67148,
+   "lat": -7.22897,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "42",
+    "name": "Kota Surabaya"
+   },
+   "note": "Location from the market's street (Jalan Tambak Osowilangun)."
+  },
+  {
+   "id": "jember_tanjung",
+   "name": "Tanjung Market (Jember)",
+   "lon": 113.6955,
+   "lat": -8.17423,
+   "wholesale": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "45",
+    "name": "Kab. Jember"
+   },
+   "note": "Wholesale series is reported on some days only."
+  }
+ ],
+ "producers": [
+  {
+   "id": "pandeglang",
+   "name": "Pandeglang Production Area",
+   "lon": 105.79948,
+   "lat": -6.54737,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "88",
+    "name": "Kab. Pandeglang"
+   }
+  },
+  {
+   "id": "serang",
+   "name": "Serang Production Area",
+   "lon": 105.98841,
+   "lat": -6.10572,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "90",
+    "name": "Kab. Serang"
+   }
+  },
+  {
+   "id": "cirebon",
+   "name": "Cirebon Production Area",
+   "lon": 108.45642,
+   "lat": -6.76118,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "103",
+    "name": "Kab. Cirebon"
+   }
+  },
+  {
+   "id": "sumedang",
+   "name": "Sumedang Production Area",
+   "lon": 107.9207,
+   "lat": -6.85971,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "109",
+    "name": "Kab. Sumedang"
+   }
+  },
+  {
+   "id": "tasikmalaya",
+   "name": "Tasikmalaya Production Area",
+   "lon": 108.06842,
+   "lat": -7.42717,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "106",
+    "name": "Kab. Tasikmalaya"
+   }
+  },
+  {
+   "id": "banjarnegara",
+   "name": "Banjarnegara Production Area",
+   "lon": 109.66007,
+   "lat": -7.35587,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "168",
+    "name": "Kab. Banjarnegara"
+   }
+  },
+  {
+   "id": "banyumas",
+   "name": "Banyumas Production Area",
+   "lon": 109.11674,
+   "lat": -7.45507,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "38",
+    "name": "Kab. Banyumas"
+   }
+  },
+  {
+   "id": "blora",
+   "name": "Blora Production Area",
+   "lon": 111.42043,
+   "lat": -7.11061,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "169",
+    "name": "Kab. Blora"
+   }
+  },
+  {
+   "id": "boyolali",
+   "name": "Boyolali Production Area",
+   "lon": 110.70386,
+   "lat": -7.38721,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "166",
+    "name": "Kab. Boyolali"
+   }
+  },
+  {
+   "id": "karanganyar",
+   "name": "Karanganyar Production Area",
+   "lon": 111.0698,
+   "lat": -7.61969,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "158",
+    "name": "Kab. Karanganyar"
+   }
+  },
+  {
+   "id": "magelang",
+   "name": "Magelang Production Area",
+   "lon": 110.21451,
+   "lat": -7.51361,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "160",
+    "name": "Kab. Magelang"
+   }
+  },
+  {
+   "id": "sragen",
+   "name": "Sragen Production Area",
+   "lon": 110.95302,
+   "lat": -7.39245,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "151",
+    "name": "Kab. Sragen"
+   }
+  },
+  {
+   "id": "brebes",
+   "name": "Brebes Production Area",
+   "lon": 108.88813,
+   "lat": -7.05207,
+   "farmgate": {
+    "source": "pihps",
+    "level": "province",
+    "ref": "14",
+    "name": "Jawa Tengah"
+   }
+  },
+  {
+   "id": "temanggung",
+   "name": "Temanggung Production Area",
+   "lon": 110.12166,
+   "lat": -7.23975,
+   "farmgate": {
+    "source": "pihps",
+    "level": "province",
+    "ref": "14",
+    "name": "Jawa Tengah"
+   }
+  },
+  {
+   "id": "kulon_progo",
+   "name": "Kulon Progo Production Area",
+   "lon": 110.14798,
+   "lat": -7.8123,
+   "farmgate": {
+    "source": "pihps",
+    "level": "province",
+    "ref": "15",
+    "name": "DI Yogyakarta"
+   }
+  },
+  {
+   "id": "bangkalan",
+   "name": "Bangkalan Production Area",
+   "lon": 112.89617,
+   "lat": -7.04636,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "114",
+    "name": "Kab. Bangkalan"
+   }
+  },
+  {
+   "id": "blitar",
+   "name": "Blitar Production Area",
+   "lon": 112.31155,
+   "lat": -8.13119,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "132",
+    "name": "Kab. Blitar"
+   }
+  },
+  {
+   "id": "bojonegoro",
+   "name": "Bojonegoro Production Area",
+   "lon": 111.81462,
+   "lat": -7.22787,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "118",
+    "name": "Kab. Bojonegoro"
+   }
+  },
+  {
+   "id": "gresik",
+   "name": "Gresik Production Area",
+   "lon": 112.65596,
+   "lat": -7.15716,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "124",
+    "name": "Kab. Gresik"
+   }
+  },
+  {
+   "id": "kediri",
+   "name": "Kediri Production Area",
+   "lon": 112.16863,
+   "lat": -7.80262,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "128",
+    "name": "Kab. Kediri"
+   }
+  },
+  {
+   "id": "lamongan",
+   "name": "Lamongan Production Area",
+   "lon": 112.32819,
+   "lat": -7.12293,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "130",
+    "name": "Kab. Lamongan"
+   }
+  },
+  {
+   "id": "malang",
+   "name": "Malang Production Area",
+   "lon": 112.68798,
+   "lat": -8.10479,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "113",
+    "name": "Kab. Malang"
+   }
+  },
+  {
+   "id": "mojokerto",
+   "name": "Mojokerto Production Area",
+   "lon": 112.50949,
+   "lat": -7.54133,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "134",
+    "name": "Kab. Mojokerto"
+   }
+  },
+  {
+   "id": "pamekasan",
+   "name": "Pamekasan Production Area",
+   "lon": 113.50039,
+   "lat": -7.07081,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "138",
+    "name": "Kab. Pamekasan"
+   }
+  },
+  {
+   "id": "sampang",
+   "name": "Sampang Production Area",
+   "lon": 113.25405,
+   "lat": -7.05781,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "123",
+    "name": "Kab. Sampang"
+   }
+  },
+  {
+   "id": "sumenep",
+   "name": "Sumenep Production Area",
+   "lon": 113.83767,
+   "lat": -6.99917,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "49",
+    "name": "Kab. Sumenep"
+   }
+  },
+  {
+   "id": "tuban",
+   "name": "Tuban Production Area",
+   "lon": 111.89322,
+   "lat": -6.95963,
+   "farmgate": {
+    "source": "pihps",
+    "level": "regency",
+    "ref": "125",
+    "name": "Kab. Tuban"
+   }
+  }
+ ],
+ "existing_markets": [
+  {
+   "id": "caringin",
+   "lon": 107.576,
+   "lat": -6.933
+  },
+  {
+   "id": "gedebage",
+   "lon": 107.693,
+   "lat": -6.944
+  },
+  {
+   "id": "kramat_jati",
+   "lon": 106.866,
+   "lat": -6.29
+  }
+ ],
+ "existing_producers": [
+  {
+   "id": "garut",
+   "lon": 107.906,
+   "lat": -7.212
+  },
+  {
+   "id": "cianjur",
+   "lon": 107.139,
+   "lat": -6.82
+  }
+ ]
+}

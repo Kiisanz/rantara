@@ -1,0 +1,9 @@
+/target
+.env
+/deploy/.env
+/deploy/backups
+/deploy/monitoring.env
+node_modules/
+/apps/web/dist
+*.dump
+*.partial

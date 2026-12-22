@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS simulations;
+DROP TABLE IF EXISTS trip_events;
+DROP TABLE IF EXISTS trips;
+DROP TABLE IF EXISTS lots;
+DROP TABLE IF EXISTS price_observations;
+DROP TABLE IF EXISTS risk_zones;
+DROP TABLE IF EXISTS segments;
+DROP TABLE IF EXISTS corridors;
+DROP TABLE IF EXISTS nodes;
+DROP TABLE IF EXISTS commodity_profiles;

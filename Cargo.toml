@@ -1,0 +1,5 @@
+[workspace]
+members = ["apps/*", "crates/*"]
+# Not Rust: the Vite web app.
+exclude = ["apps/web"]
+resolver = "3"

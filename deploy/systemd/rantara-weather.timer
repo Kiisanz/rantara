@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh the Rantara corridor temperature forecast every three hours
+
+[Timer]
+OnCalendar=*-*-* 00/3:10:00 Asia/Jakarta
+Persistent=true
+RandomizedDelaySec=5min
+
+[Install]
+WantedBy=timers.target
