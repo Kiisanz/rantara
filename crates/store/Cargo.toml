@@ -7,7 +7,7 @@ license = "Apache-2.0"
 [dependencies]
 chrono = { version = "0.4", features = ["serde"] }
 domain = { path = "../domain" }
-rustnx = { version = "0.13.0", features = ["data-postgres", "data-chrono", "data-uuid", "data-json"] }
+rustnx = { version = "0.14.1", features = ["data-postgres", "data-chrono", "data-uuid", "data-json"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"

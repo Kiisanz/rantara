@@ -1578,9 +1578,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "500aec3e388016a4334b254ad7b9a187ebe1b7c0a57d58e7127ac023d35b512d"
+checksum = "0a4e19c91e9a6004e290ddc8becdb513484c76bee4feca214502bcbff1e15686"
 dependencies = [
  "rustnx-auth",
  "rustnx-data",
@@ -1594,9 +1594,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-auth"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c16ae743244a8efa82e6621260151845e46cdb4752f076019d42d160c5749be"
+checksum = "a84aa31b78694645551010943474210bd44fc32c3fd704ce937c1948af1415d4"
 dependencies = [
  "base64",
  "bytes",
@@ -1617,9 +1617,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-data"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "758621af0ca5da60eb31fae60d8cdcb84e60408d5ca271523a6fb25e5496ab5d"
+checksum = "0abc2d1c79e09a32bdec5654344c21b0f6c110e7a9ca02e07c8cc8353b4d0c2c"
 dependencies = [
  "chrono",
  "futures-core",
@@ -1639,9 +1639,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-data-macros"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f7fcedca773a3812d051397909eaad2e868f6d0a236922d911ffceaa4eddf0b"
+checksum = "88e539a9df3fbcea30d7e8b40f864e3a01ea3d8f9d04cfeab3b533ad86770966"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1651,9 +1651,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-health-checks"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23dbd7408ce33d97f8e06240e31a7fe5e5398f39a02b9efdbc4e8c2ec79e107f"
+checksum = "ae2d2e34a2d2388c00398c4af307ceca99ccb02131090d4af91e571769c8869b"
 dependencies = [
  "http",
  "rustnx-hosting",
@@ -1665,9 +1665,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-hosting"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d936cde4e936e52b11b0442b05acbc8abbe88874815634b3aaf63dd0f8757ab5"
+checksum = "4556ff05b238dd8b828af9f1cf465eb949f7608963de3e63efd39925485ec2f9"
 dependencies = [
  "fastrand",
  "indexmap",
@@ -1682,9 +1682,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-http"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6248e84009bcc742418af0d24065361e77df2a6568106cd0231aed97801aa8a3"
+checksum = "b76bf3ab14f6cc22d7ba4255d3e269fba36701d12294fd508897a61964b29bc6"
 dependencies = [
  "bytes",
  "http",
@@ -1702,9 +1702,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-openapi"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "81ad16ed29c9a56acf6147a35d848dc6517e20772dc7ec7dffbdb638c69b4480"
+checksum = "756cd882e30a404cc80bcef45317bd6279ebfb0bc6a180338e75b2558ae73771"
 dependencies = [
  "http",
  "rustnx-auth",
@@ -1719,9 +1719,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-resilience"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c9fdea335fa0f46b9affde02ddb6685899be55f6c27c94a0ce4e88cb67a24b8c"
+checksum = "7b4e214ca49f5e7fcd6a726bdfe0a0c07ed6cb9fcc0195b63cd463b16ef68fab"
 dependencies = [
  "rustnx-hosting",
  "tokio",
@@ -1729,9 +1729,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-telemetry"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8d0ebe4c56f2203873eb741d19c3f56033f34fc5e8be701e93e8cad289a07681"
+checksum = "1aaa348d1b2d59e81262ea680e4483a86b5928f68dcbc231ac418fc541031355"
 dependencies = [
  "getrandom 0.2.17",
  "http",
@@ -1746,9 +1746,9 @@ dependencies = [
 
 [[package]]
 name = "rustnx-web"
-version = "0.13.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd907e47cf4956710c08d30ddf99f818a15490b5bb1a53582436262e3e85483f"
+checksum = "37d1787b9e094ecb810ca191a906810f32f73e36a153057b8171ef7a2c3491cc"
 dependencies = [
  "aes-gcm",
  "base64",
