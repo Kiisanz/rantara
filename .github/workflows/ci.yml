@@ -15,6 +15,24 @@ concurrency:
 jobs:
   rust:
     runs-on: ubuntu-latest
+    # Same image as deploy/compose.yaml, so the store tests run against real PostGIS.
+    services:
+      postgis:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_USER: rantara
+          POSTGRES_PASSWORD: rantara
+          POSTGRES_DB: rantara
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U rantara"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # Throwaway CI database, not a secret.
+      Database__ConnectionString: postgres://rantara:rantara@localhost:5432/rantara
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -23,6 +41,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - run: cargo fmt --all --check
       - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo run -p ingestor --locked -- migrate
       - run: cargo test --workspace --locked
 
   web:
